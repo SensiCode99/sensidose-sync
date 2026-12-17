@@ -2,7 +2,7 @@
 
 A small self-hosted Discord bot. It lives on your own computer — no third-party bot hosts, no dashboards, your token never leaves your machine.
 
-Built for **MUSIC IN THE WHOLE WORLD**, the curation server behind [SensiDose](https://sensidose.sensicode99.com). Separate from SensiReacts on purpose: different token, different permissions, and a music-sync hiccup can never touch the reaction bot.
+Built for the **SensiDose** Discord server, the curation community behind [SensiDose](https://sensidose.sensicode99.com). Separate from SensiReacts on purpose: different token, different permissions, and a music-sync hiccup can never touch the reaction bot.
 
 ## What it does
 
@@ -39,7 +39,7 @@ You need [Node.js](https://nodejs.org) (LTS is fine — you already have Node fo
 
 1. **Create the app** at the [Discord Developer Portal](https://discord.com/developers/applications) → New Application → name it **SensiDose Sync**
 2. **Bot page → Privileged Gateway Intents → turn ON "Message Content Intent"** (without it the bot can log in but can't read a single link). Server Members Intent stays off
-3. **Invite it to MUSIC IN THE WHOLE WORLD only**, with permissions View Channel + Read Message History + Send Messages + Add Reactions + Embed Links (permission integer `85056`):
+3. **Invite it to the SensiDose server only**, with permissions View Channel + Read Message History + Send Messages + Add Reactions + Embed Links (permission integer `85056`):
    `https://discord.com/oauth2/authorize?client_id=YOUR_APP_ID&permissions=85056&integration_type=0&scope=bot`
    (swap in your app's ID from the General Information page). Send Messages + Embed Links are only actually used in the sync-log channel
 4. **Give the bot's role sight**: in the server, make sure the bot's role can see the music categories, 📥┃submissions, and 🧾┃sync-log
