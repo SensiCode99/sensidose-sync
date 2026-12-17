@@ -118,7 +118,7 @@ async function startBot({ token, channels, processor, store, log }) {
     log(`SensiDose Sync is online as ${client.user.tag}.`);
     const guild = client.guilds.cache.get(channels.guildId);
     if (!guild) {
-      log(`⚠️ I cannot see guild ${channels.guildId}. Is the bot invited to MUSIC IN THE WHOLE WORLD?`);
+      log(`⚠️ I cannot see guild ${channels.guildId}. Is the bot invited to the SensiDose server?`);
       return;
     }
     if (channels.syncLogChannelId) {
